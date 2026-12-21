@@ -20,6 +20,7 @@ LINE = (
 
 
 def main() -> None:
+    # Competition cap is 160 characters; the line sits at 153.
     assert len(LINE) <= 160, len(LINE)
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     try:
